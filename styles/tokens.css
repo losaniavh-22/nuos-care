@@ -1,0 +1,273 @@
+/* =============================================
+   NUOS Care Design System — Colors & Typography
+   ============================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Poppins:wght@400;500;600;700&display=swap');
+
+/* ── BASE COLOR TOKENS ─────────────────────── */
+:root {
+  /* Brand Blues */
+  --nuos-blue-light:   #B9D8F2;  /* Soft Sky Blue — badge bg, highlights */
+  --nuos-blue:         #5BA3D9;  /* Medium Blue — logo, primary interactive */
+  --nuos-blue-dark:    #3A7FB5;  /* Darker blue — hover states */
+
+  /* Brand Pinks & Accents */
+  --nuos-pink:         #F7C6D9;  /* Blush Pink — secondary accent, gradient blob */
+  --nuos-lavender:     #A78BFA;  /* Lavender — gradient text end, highlights */
+  --nuos-lavender-light: #DDD6FE; /* Light Lavender — subtle bg */
+
+  /* Neutrals */
+  --nuos-white:        #FFFFFF;
+  --nuos-grey-50:      #F9F9F9;
+  --nuos-grey-100:     #F4F4F4;  /* Light Grey — section backgrounds */
+  --nuos-grey-200:     #E8E8E8;
+  --nuos-grey-400:     #A0A0A0;  /* Muted text */
+  --nuos-charcoal:     #333333;  /* Primary text */
+  --nuos-black:        #1A1A1A;
+
+  /* Semantic / Functional */
+  --nuos-star:         #F59E0B;  /* Star rating yellow */
+  --nuos-success:      #4CAF50;
+  --nuos-error:        #EF4444;
+
+  /* ── GRADIENTS ─────────────────────────────── */
+  --nuos-grad-text:    linear-gradient(135deg, #5BA3D9 0%, #A78BFA 100%);
+  --nuos-grad-blob-bg: radial-gradient(ellipse at 0% 0%, #F7C6D9 0%, transparent 50%),
+                       radial-gradient(ellipse at 100% 100%, #B9D8F2 0%, transparent 50%),
+                       radial-gradient(ellipse at 100% 0%, #DDD6FE 0%, transparent 40%),
+                       #FFFFFF;
+  --nuos-grad-badge:   linear-gradient(135deg, #B9D8F2 0%, #DDD6FE 100%);
+}
+
+/* ── SEMANTIC COLOR TOKENS ─────────────────── */
+:root {
+  --color-bg:           var(--nuos-white);
+  --color-bg-subtle:    var(--nuos-grey-100);
+  --color-bg-card:      var(--nuos-white);
+  --color-bg-blob:      var(--nuos-grad-blob-bg);
+
+  --color-fg:           var(--nuos-charcoal);
+  --color-fg-muted:     var(--nuos-grey-400);
+  --color-fg-inverse:   var(--nuos-white);
+
+  --color-primary:      var(--nuos-blue);
+  --color-primary-light: var(--nuos-blue-light);
+  --color-primary-dark: var(--nuos-blue-dark);
+
+  --color-accent:       var(--nuos-pink);
+  --color-accent-2:     var(--nuos-lavender);
+
+  --color-border:       var(--nuos-grey-200);
+  --color-badge-bg:     var(--nuos-blue-light);
+  --color-badge-text:   var(--nuos-blue-dark);
+}
+
+/* ── TYPOGRAPHY TOKENS ─────────────────────── */
+:root {
+  --font-display:  'Libre Caslon Text', Georgia, serif;
+  --font-body:     'Poppins', system-ui, sans-serif;
+
+  /* Scale */
+  --text-xs:    12px;
+  --text-sm:    14px;
+  --text-base:  16px;
+  --text-md:    18px;
+  --text-lg:    20px;
+  --text-xl:    24px;
+  --text-2xl:   28px;
+  --text-3xl:   32px;
+  --text-4xl:   40px;
+  --text-5xl:   48px;
+
+  /* Weight */
+  --weight-regular:   400;
+  --weight-medium:    500;
+  --weight-semibold:  600;
+  --weight-bold:      700;
+
+  /* Line heights */
+  --leading-tight:  1.2;
+  --leading-snug:   1.35;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+
+  /* Letter spacing */
+  --tracking-tight:  -0.01em;
+  --tracking-normal:  0em;
+  --tracking-wide:    0.02em;
+}
+
+/* ── SPACING TOKENS ────────────────────────── */
+:root {
+  --space-1:   4px;
+  --space-2:   8px;
+  --space-3:   12px;
+  --space-4:   16px;
+  --space-5:   20px;
+  --space-6:   24px;
+  --space-8:   32px;
+  --space-10:  40px;
+  --space-12:  48px;
+  --space-16:  64px;
+  --space-20:  80px;
+  --space-24:  96px;
+}
+
+/* ── BORDER RADIUS TOKENS ──────────────────── */
+:root {
+  --radius-sm:   6px;
+  --radius-md:   12px;
+  --radius-lg:   16px;
+  --radius-xl:   24px;
+  --radius-pill: 999px;
+}
+
+/* ── SHADOW TOKENS ─────────────────────────── */
+:root {
+  --shadow-xs:   0 1px 3px rgba(0,0,0,0.06);
+  --shadow-sm:   0 2px 8px rgba(0,0,0,0.08);
+  --shadow-md:   0 4px 16px rgba(0,0,0,0.10);
+  --shadow-lg:   0 8px 32px rgba(0,0,0,0.12);
+  --shadow-blue: 0 4px 20px rgba(91,163,217,0.30);
+}
+
+/* ── SEMANTIC ELEMENT STYLES ───────────────── */
+
+/* Headings — Libre Caslon Text */
+.h1, h1 {
+  font-family: var(--font-display);
+  font-size: var(--text-5xl);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-snug);
+  color: var(--color-fg);
+  letter-spacing: var(--tracking-tight);
+}
+.h2, h2 {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-snug);
+  color: var(--color-fg);
+}
+.h3, h3 {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-snug);
+  color: var(--color-fg);
+}
+
+/* Gradient heading — blue to lavender */
+.h-gradient {
+  background: var(--nuos-grad-text);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Body text */
+.body, p {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  color: var(--color-fg);
+}
+.body-lg {
+  font-family: var(--font-body);
+  font-size: var(--text-md);
+  line-height: var(--leading-relaxed);
+  color: var(--color-fg);
+}
+.caption {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--color-fg-muted);
+  line-height: var(--leading-normal);
+}
+
+/* ── UTILITY CLASSES ───────────────────────── */
+
+/* Blob background */
+.bg-blob {
+  background: var(--color-bg-blob);
+}
+
+/* Badge pill */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--color-badge-bg);
+  color: var(--color-badge-text);
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-medium);
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+}
+
+/* Card */
+.card {
+  background: var(--color-bg-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-4);
+}
+
+/* Primary button */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-primary);
+  color: var(--nuos-white);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: var(--weight-semibold);
+  padding: 12px 28px;
+  border-radius: var(--radius-pill);
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+  box-shadow: var(--shadow-blue);
+}
+.btn-primary:hover  { background: var(--color-primary-dark); box-shadow: var(--shadow-md); }
+.btn-primary:active { transform: scale(0.97); }
+
+/* Secondary button (pink accent) */
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--nuos-pink);
+  color: var(--nuos-charcoal);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: var(--weight-semibold);
+  padding: 12px 28px;
+  border-radius: var(--radius-pill);
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+.btn-secondary:hover  { background: #f0afc9; }
+.btn-secondary:active { transform: scale(0.97); }
+
+/* Ghost button */
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: var(--color-primary);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: var(--weight-semibold);
+  padding: 11px 28px;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--color-primary);
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+.btn-ghost:hover  { background: var(--nuos-blue-light); }
+.btn-ghost:active { transform: scale(0.97); }
